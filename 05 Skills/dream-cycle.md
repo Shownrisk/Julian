@@ -142,4 +142,4 @@ Adjust by updating the scheduled task's prompt; the schedule itself stays daily.
 
 ## Future expansion
 
-If you install the optional brain CLI runtime (see `00 Notes/setup/brain-cli-install.md` if you've added it), the dream cycle can call the CLI's hybrid-search and durable-job primitives instead of running the Python script directly. Until then, the Python script is the working v1 and runs identically.
+If you wire up the optional brain CLI runtime (an add-on not bundled with this template), the dream cycle can call the CLI's hybrid-search and durable-job primitives instead of running the Python script directly. Until then, the Python script is the working v1 and runs identically.
