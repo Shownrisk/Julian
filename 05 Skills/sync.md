@@ -198,7 +198,7 @@ How content gets into `inbox/` from various Claude contexts:
 |---|---|
 | This Claude Code session (in the vault) | Direct write — `/sync` not needed for content created here |
 | Other Claude Code session (e.g., [your-business-folder], [automation-project]) | The session writes directly to `C:\Users\you\Documents\you-mind\inbox\` using the absolute path |
-| Claude Desktop with filesystem MCP | Claude Desktop writes directly via filesystem MCP server. **Setup doc:** `00 Notes/setup/filesystem-mcp-for-claude-desktop.md` |
+| Claude Desktop with filesystem MCP | Claude Desktop writes directly via the filesystem MCP server — point the MCP server at your vault path. |
 | claude.ai web (no filesystem) | You exports the chat (built-in feature or copy/paste) → drops the export into `inbox/` (via cloud-sync folder if remote) |
 | Phone via Dispatch / iPhone Notes / etc. | Drops to a cloud-synced folder mirrored into `inbox/` (OneDrive recommended — you already has it) |
 | Voice memos | Transcribe (Whisper or OS native) → drop transcript into `inbox/` |
