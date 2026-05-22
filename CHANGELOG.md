@@ -24,7 +24,7 @@ Skill system upgrade — turns the vault from a passive notes folder into a self
 - **`dream-cycle`** — daily scheduled maintenance: typed-graph refresh + `/lint` + a prioritized morning digest.
 - **`routing-eval`** — validates RESOLVER routing against JSONL fixtures (`05 Skills/eval/`) + a Python runner.
 - **`skillify`** — 10-item durable-skill audit (triggers, fixtures, tests, resolver entry, MECE check) before any new skill ships.
-- **Optional brain CLI runtime** — setup guide for hybrid vector + keyword search and an MCP server. Optional; all v2.0 features work without it.
+- **Optional brain CLI runtime (not bundled)** — v2.0 is compatible with an optional hybrid-search + MCP layer, but it is not included in this template. The Python scripts in `05 Skills/scripts/` are the shipped implementation; all v2.0 features work without any CLI.
 - **`RELEASE_NOTES.md`** — full v2.0 changelog + migration notes.
 
 ### Changed
