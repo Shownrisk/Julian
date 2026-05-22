@@ -74,7 +74,7 @@ Skillify audit on existing skills: **new v2.0 skills score 10/10, older skills s
 If you're upgrading from PlutoBrain v1.5 → v2.0:
 
 1. **Add the new files** by copying from this release into your vault.
-2. **Update `CLAUDE.md`** with the additions from `README_v2_ADDITIONS.md`.
+2. **Update `CLAUDE.md`** — this release's `CLAUDE.md` already ships with the v2.0 sections (RESOLVER + conventions in required-reading, plus the Conventions, Scheduled-tasks, and entity-page-format sections). If you maintain a customized `CLAUDE.md`, copy those sections across.
 3. **Run the typed-links extractor** to generate `typed-edges.jsonl`.
 4. **Run the skillify audit** to see which existing skills need bringing up to the new standard.
 5. **Migrate entity pages** to the compiled-truth + timeline format as you touch them (not in a big-bang sweep).
