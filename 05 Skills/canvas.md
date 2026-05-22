@@ -26,30 +26,30 @@ Canvases live at `00 Notes/canvases/<name>.canvas` by default. The default vault
 
 ```json
 {
- "nodes": [
- {
- "id": "<unique-id>",
- "type": "text" | "file" | "link" | "group",
- "x": <number>,
- "y": <number>,
- "width": <number>,
- "height": <number>,
- "color": "1" | "2" | "3" | "4" | "5" | "6", // 1=red 2=orange 3=yellow 4=green 5=cyan 6=purple
- // For text: "text": "<markdown>"
- // For file: "file": "path/to/note.md"
- // For link: "url": "https://..."
- // For group: "label": "<zone label>"
- }
- ],
- "edges": [
- {
- "id": "<unique-id>",
- "fromNode": "<node-id>",
- "fromSide": "right",
- "toNode": "<node-id>",
- "toSide": "left"
- }
- ]
+  "nodes": [
+    {
+      "id": "<unique-id>",
+      "type": "text" | "file" | "link" | "group",
+      "x": <number>,
+      "y": <number>,
+      "width": <number>,
+      "height": <number>,
+      "color": "1" | "2" | "3" | "4" | "5" | "6",  // 1=red 2=orange 3=yellow 4=green 5=cyan 6=purple
+      // For text: "text": "<markdown>"
+      // For file: "file": "path/to/note.md"
+      // For link: "url": "https://..."
+      // For group: "label": "<zone label>"
+    }
+  ],
+  "edges": [
+    {
+      "id": "<unique-id>",
+      "fromNode": "<node-id>",
+      "fromSide": "right",
+      "toNode": "<node-id>",
+      "toSide": "left"
+    }
+  ]
 }
 ```
 
