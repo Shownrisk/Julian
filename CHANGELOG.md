@@ -10,6 +10,37 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) loos
 
 ---
 
+## [v2.0] — 2026-05-15
+
+Skill system upgrade — turns the vault from a passive notes folder into a self-wiring brain. The source-of-truth (your markdown vault) is unchanged; everything added is additive.
+
+### Added
+
+- **Conventions folder** (`05 Skills/conventions/`) — 7 cross-cutting rule files (brain-first, quality, capture-routing, page-format, tiered-enrichment, model-routing, test-before-bulk) + README. Every skill references them; update once, apply everywhere.
+- **`RESOLVER.md` skill dispatcher** — intent → skill routing table.
+- **Entity templates** (`00 Notes/_templates/`) — 5 templates (person, company, place, concept, vehicle) + README, in the compiled-truth + timeline page format.
+- **`typed-links`** — zero-LLM regex extractor that turns wikilinks into typed graph edges (`works_at`, `founded`, `attended`, `drives`, `lives_in`, …). Output: `typed-edges.jsonl` at vault root. Script: `05 Skills/scripts/typed-links-extract.py`.
+- **`signal-detector`** — per-turn entity capture into `inbox/.signals/` for `/sync` to consume.
+- **`dream-cycle`** — daily scheduled maintenance: typed-graph refresh + `/lint` + a prioritized morning digest.
+- **`routing-eval`** — validates RESOLVER routing against JSONL fixtures (`05 Skills/eval/`) + a Python runner.
+- **`skillify`** — 10-item durable-skill audit (triggers, fixtures, tests, resolver entry, MECE check) before any new skill ships.
+- **Optional brain CLI runtime** — setup guide for hybrid vector + keyword search and an MCP server. Optional; all v2.0 features work without it.
+- **`RELEASE_NOTES.md`** — full v2.0 changelog + migration notes.
+
+### Changed
+
+- **`CLAUDE.md`** — required-reading order now includes `RESOLVER.md` (#6) and `05 Skills/conventions/` (#7); adds Conventions, Scheduled-tasks, and entity-page-format (compiled-truth + timeline) sections; skills list expanded with the 5 new skills.
+- **`README.md`** — "New in v2.0" section, expanded skill inventory, and v2.0 folder-tree annotations.
+- **`lint`** — now also flags missing TLDRs, missing Counter-Arguments sections, and contradictions between pages.
+
+### Not changed
+
+- Vault folder structure — same as v1.x.
+- Existing skills — still work as-is; new conventions are additive.
+- Source-of-truth — markdown vault remains canonical; `typed-edges.jsonl` is derived.
+
+---
+
 ## [v1.3] — 2026-05-08
 
 ### Added
