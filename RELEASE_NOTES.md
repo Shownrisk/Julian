@@ -59,7 +59,7 @@ Skills cite conventions by reference instead of re-stating rules, so updating a 
 
 ### CLI runtime (optional)
 
-A backend CLI is wired in but not required. PlutoBrain ships everything as standalone Python scripts + markdown skills, so the vault works without any CLI install. If you want hybrid vector + keyword search, MCP server exposure, and durable job queues, see `00 Notes/setup/brain-cli-install.md` for the optional install path.
+A backend CLI is an optional layer, not required. PlutoBrain ships everything as standalone Python scripts + markdown skills, so the vault works without any CLI install. An optional CLI add-on (hybrid vector + keyword search, MCP server exposure, durable job queues) is **not bundled with this template** — the scripts in `05 Skills/scripts/` are the shipped implementation.
 
 ## Stats from a real run
 

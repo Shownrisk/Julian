@@ -224,7 +224,7 @@ Templates for each entity type live in `00 Notes/_templates/`.
 
 For users who want hybrid vector + keyword search, an MCP server exposing the brain to Claude clients natively, and a durable job queue for background work — the brain CLI runtime is an optional add-on. PlutoBrain works fully without it.
 
-See the install guide at `00 Notes/setup/brain-cli-install.md` if you want the CLI layer. Otherwise the Python scripts in `05 Skills/scripts/` are the working v1 implementation.
+The CLI layer is an optional add-on and is **not bundled with this template** — the Python scripts in `05 Skills/scripts/` are the working implementation that ships here.
 
 ## Philosophy
 

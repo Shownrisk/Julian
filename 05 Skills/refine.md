@@ -19,20 +19,20 @@ description: On-demand vault refinement — walks notes interactively to enrich,
 ## Scope arguments
 
 ```
-/refine # Walk EVERYTHING — all stubs and notes (longest run)
-/refine companies # 00 Notes/companies/
-/refine people # 00 Notes/people/
-/refine places # 00 Notes/places/
-/refine concepts # 00 Notes/concepts/ (recursive into subfolders)
-/refine concepts/trading # Specific subfolder
-/refine vehicles # 00 Notes/vehicles/
-/refine sources # 00 Notes/sources/
-/refine email-threads # 00 Notes/email-threads/
-/refine saved-chats # 00 Notes/saved-chats/
-/refine research # 00 Notes/research/
-/refine setup # 00 Notes/setup/
-/refine projects # 03 Projects/ (recursive)
-/refine <specific-file-path> # Single file
+/refine                            # Walk EVERYTHING — all stubs and notes (longest run)
+/refine companies                  # 00 Notes/companies/
+/refine people                     # 00 Notes/people/
+/refine places                     # 00 Notes/places/
+/refine concepts                   # 00 Notes/concepts/ (recursive into subfolders)
+/refine concepts/trading           # Specific subfolder
+/refine vehicles                   # 00 Notes/vehicles/
+/refine sources                    # 00 Notes/sources/
+/refine email-threads              # 00 Notes/email-threads/
+/refine saved-chats                # 00 Notes/saved-chats/
+/refine research                   # 00 Notes/research/
+/refine setup                      # 00 Notes/setup/
+/refine projects                   # 03 Projects/ (recursive)
+/refine <specific-file-path>       # Single file
 ```
 
 Default scope when invoked with no args: prompt you to choose, with counts displayed for each scope so he can pick a manageable batch.
@@ -52,16 +52,16 @@ For each note in scope, in order (alphabetical by filename within folders):
 Present to you:
 ```
 [note 7 of 31]
-File: 00 Notes/companies/<name>.md
-Type: company
-Created: 2026-04-29 from gmail-life-extract
-Status: stub
-Backlinks: 3 incoming (X, Y, Z)
-References: 4 mentions across vault content
-Content: <2-3 sentence preview>
+File:        00 Notes/companies/<name>.md
+Type:        company
+Created:     2026-04-29 from gmail-life-extract
+Status:      stub
+Backlinks:   3 incoming (X, Y, Z)
+References:  4 mentions across vault content
+Content:     <2-3 sentence preview>
 
 Proposed action: <KEEP | DELETE | ENRICH | MERGE | MOVE | RENAME>
-Reasoning: <one-line explanation of why this action is proposed>
+Reasoning:   <one-line explanation of why this action is proposed>
 ```
 
 Action proposals based on:
