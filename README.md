@@ -6,7 +6,7 @@
 [![Built on Obsidian](https://img.shields.io/badge/Built%20on-Obsidian-7C3AED?logo=obsidian)](https://obsidian.md)
 [![Powered by Claude](https://img.shields.io/badge/Powered%20by-Claude-D97757)](https://claude.com)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord)](https://discord.gg/SChW8hVmRv)
-[![YouTube Walkthrough](https://img.shields.io/badge/YouTube-Walkthrough-FF0000?logo=youtube)](https://youtube.com/@pluto)
+[![YouTube Walkthrough](https://img.shields.io/badge/YouTube-Walkthrough-FF0000?logo=youtube)](https://youtube.com/@buildingpluto)
 
 ![PlutoBrain demo](media/demo.gif)
 
